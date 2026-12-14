@@ -2,7 +2,7 @@
 
 A full-featured React e-commerce site for a fictional luxury perfume brand, built to explore end-to-end frontend architecture: multi-page routing, cart/wishlist state, animated interactions, and SEO — not just a landing page.
 
-**🔗 Live site:** [noir-oud-perfume-store-oy19.vercel.app](https://noir-oud-perfume-store-oy19.vercel.app/)
+**🔗 Live site:** [https://perfume-shop-neon-psi.vercel.app/)
 
 ---
 
